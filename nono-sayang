@@ -1,0 +1,221 @@
+!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jangan Ngambek Ya ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 8px;
+      transition: 0.2s;
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: float 1.5s infinite alternate;
+    }
+
+    @keyframes float {
+      from {transform: translateY(0);}
+      to {transform: translateY(-10px);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="card">
+    <h1>Jangan Ngambek Ya Sayang Sal 🥺</h1>
+    <p>Aku minta maaf kalau bikin kamu pundung…</p>
+    <div class="heart">❤️ 💖 💕</div>
+
+    <p>Mau maafin aku?</p>
+
+    <button class="yes" onclick="maafin()">Iyaaa 😘</button>
+    <button class="no" onclick="makin()">Enggak 😤</button>
+  </div>
+
+  <script>
+    function maafin() {
+      document.getElementById("card").innerHTML = `
+        <h1>Yeayyy 🥰</h1>
+        <p>Makasih yaaa… kamu paling baik sedunia 💖</p>
+        <div class="heart">💞 💕 💓</div>
+        <p>Nanti aku traktir es krim 🍦</p>
+      `;
+    }
+
+    function makin() {
+      const teks = [
+        "Ayolahhh 😭",
+        "Jangan lama-lama ngambek donggg 🥺",
+        "Aku salahhhh 😖",
+        "Plisss cantik 🙏💖"
+      ];
+
+      const random = teks[Math.floor(Math.random() * teks.length)];
+      alert(random);
+    }
+  </script>
+
+</body>
+</html><!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <title>Jangan Ngambek Ya ❤️</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Comic Sans MS", cursive;
+      background: linear-gradient(135deg, #ffb6c1, #ffc0cb);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+    }
+
+    .card {
+      background: white;
+      padding: 30px;
+      border-radius: 20px;
+      text-align: center;
+      width: 320px;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+      animation: fadeIn 1s ease;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+
+    p {
+      font-size: 18px;
+    }
+
+    button {
+      border: none;
+      padding: 12px 20px;
+      border-radius: 30px;
+      font-size: 16px;
+      cursor: pointer;
+      margin: 8px;
+      transition: 0.2s;
+    }
+
+    .yes {
+      background: #ff4d6d;
+      color: white;
+    }
+
+    .no {
+      background: #ddd;
+    }
+
+    button:hover {
+      transform: scale(1.1);
+    }
+
+    @keyframes fadeIn {
+      from {opacity: 0; transform: translateY(20px);}
+      to {opacity: 1; transform: translateY(0);}
+    }
+
+    .heart {
+      font-size: 30px;
+      animation: float 1.5s infinite alternate;
+    }
+
+    @keyframes float {
+      from {transform: translateY(0);}
+      to {transform: translateY(-10px);}
+    }
+  </style>
+</head>
+<body>
+
+  <div class="card" id="card">
+    <h1>Jangan Ngambek Ya 🥺</h1>
+    <p>Aku minta maaf kalau bikin kamu kesel…</p>
+    <div class="heart">❤️ 💖 💕</div>
+
+    <p>Mau maafin aku?</p>
+
+    <button class="yes" onclick="maafin()">Iyaaa 😘</button>
+    <button class="no" onclick="makin()">Enggak 😤</button>
+  </div>
+
+  <script>
+    function maafin() {
+      document.getElementById("card").innerHTML = `
+        <h1>Yeayyy 🥰</h1>
+        <p>Makasih yaaa… kamu paling baik sedunia 💖</p>
+        <div class="heart">💞 💕 💓</div>
+        <p>Nanti aku traktir es krim 🍦</p>
+      `;
+    }
+
+    function makin() {
+      const teks = [
+        "Ayolahhh 😭",
+        "Jangan lama-lama ngambek donggg 🥺",
+        "Aku salahhhh 😖",
+        "Plisss cantik 🙏💖"
+      ];
+
+      const random = teks[Math.floor(Math.random() * teks.length)];
+      alert(random);
+    }
+  </script>
+
+</body>
+</html>
